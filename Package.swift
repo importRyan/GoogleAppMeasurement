@@ -36,10 +36,10 @@ let package = Package(
   ],
   dependencies: [
     .package(url: "https://github.com/importRyan/GoogleUtilities.git", revision: "3607538cee5b2a20d8eec2dd1b6b3b946ce81128"),
-    .package(url: "https://github.com/importRyan/nanopb.git", revision: "20639538b6e31f688a8cd9d18dd2d06a736cf1f0"),
+    .package(url: "https://github.com/importRyan/nanopb.git", revision: "472eb01ad9e4108332bba93582e1871ebdda6308"),
     .package(
       url: "https://github.com/importRyan/google-ads-on-device-conversion-ios-sdk",
-      revision: "27175046dea5b0a00d689b9336661d2e697652b3"
+      revision: "f70c3650b30f9429a3d2155a0a4cd65d34988ee7"
     ),
   ],
   targets: [
