@@ -19,7 +19,7 @@ import PackageDescription
 
 let package = Package(
   name: "GoogleAppMeasurement",
-  platforms: [.iOS(.v15), .macOS(.v10_15), .tvOS(.v15), .watchOS(.v7)],
+  platforms: [.iOS(.v15), .macOS(.v10_15), .tvOS(.v15), .watchOS(.v9)],
   products: [
     .library(
       name: "GoogleAppMeasurement",
@@ -35,11 +35,11 @@ let package = Package(
     ),
   ],
   dependencies: [
-    .package(url: "https://github.com/google/GoogleUtilities.git", "8.1.0" ..< "9.0.0"),
-    .package(url: "https://github.com/firebase/nanopb.git", "2.30910.0" ..< "2.30911.0"),
+    .package(url: "https://github.com/importRyan/GoogleUtilities.git", revision: "3607538cee5b2a20d8eec2dd1b6b3b946ce81128"),
+    .package(url: "https://github.com/importRyan/nanopb.git", revision: "20639538b6e31f688a8cd9d18dd2d06a736cf1f0"),
     .package(
-      url: "https://github.com/googleads/google-ads-on-device-conversion-ios-sdk",
-      "3.6.0" ..< "3.7.0"
+      url: "https://github.com/importRyan/google-ads-on-device-conversion-ios-sdk",
+      revision: "27175046dea5b0a00d689b9336661d2e697652b3"
     ),
   ],
   targets: [
